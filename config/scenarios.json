@@ -1,0 +1,134 @@
+{
+  "scenarios": {
+    "concert_hall": {
+      "description": "Concert hall with piano and violin",
+      "sources": [
+        {
+          "name": "Piano",
+          "position": [3, 4, 1.5],
+          "frequency": 440,
+          "amplitude": 1.0
+        },
+        {
+          "name": "Violin", 
+          "position": [7, 6, 1.5],
+          "frequency": 880,
+          "amplitude": 0.8
+        }
+      ],
+      "path": {
+        "start_pos": [1, 1, 1.5],
+        "end_pos": [9, 9, 1.5],
+        "target_source": 0
+      },
+      "optimization": {
+        "population_size": 40,
+        "max_generations": 50,
+        "mutation_rate": 0.12,
+        "crossover_rate": 0.8,
+        "num_waypoints": 6
+      }
+    },
+    
+    "restaurant": {
+      "description": "Noisy restaurant environment",
+      "sources": [
+        {
+          "name": "Target Speaker",
+          "position": [2, 2, 1.6],
+          "frequency": 250,
+          "amplitude": 0.8
+        },
+        {
+          "name": "Background Noise",
+          "position": [8, 8, 1.5],
+          "frequency": 1000,
+          "amplitude": 1.2
+        }
+      ],
+      "path": {
+        "start_pos": [0.5, 0.5, 1.5],
+        "end_pos": [9.5, 9.5, 1.5],
+        "target_source": 0
+      },
+      "optimization": {
+        "population_size": 60,
+        "max_generations": 75,
+        "mutation_rate": 0.15,
+        "crossover_rate": 0.85,
+        "num_waypoints": 8
+      }
+    },
+    
+    "frequency_study": {
+      "description": "Study of different frequency separations",
+      "sources": [
+        {
+          "name": "Low Frequency",
+          "position": [2, 8, 1.5],
+          "frequency": 200,
+          "amplitude": 1.0
+        },
+        {
+          "name": "High Frequency",
+          "position": [8, 2, 1.5],
+          "frequency": 2000,
+          "amplitude": 1.0
+        }
+      ],
+      "path": {
+        "start_pos": [1, 1, 1.5],
+        "end_pos": [9, 9, 1.5],
+        "target_source": 0
+      },
+      "optimization": {
+        "population_size": 30,
+        "max_generations": 40,
+        "mutation_rate": 0.1,
+        "crossover_rate": 0.8,
+        "num_waypoints": 5
+      }
+    },
+    
+    "close_sources": {
+      "description": "Two sources very close in frequency",
+      "sources": [
+        {
+          "name": "Source A",
+          "position": [3, 3, 1.5],
+          "frequency": 440,
+          "amplitude": 1.0
+        },
+        {
+          "name": "Source B",
+          "position": [7, 7, 1.5],
+          "frequency": 445,
+          "amplitude": 1.0
+        }
+      ],
+      "path": {
+        "start_pos": [1, 1, 1.5],
+        "end_pos": [9, 9, 1.5],
+        "target_source": 0
+      },
+      "optimization": {
+        "population_size": 50,
+        "max_generations": 60,
+        "mutation_rate": 0.08,
+        "crossover_rate": 0.9,
+        "num_waypoints": 7
+      }
+    }
+  },
+  
+  "default_environment": {
+    "bounds": [10.0, 10.0, 3.0],
+    "head_size": 0.175
+  },
+  
+  "visualization_settings": {
+    "update_interval": 200,
+    "plot_dpi": 300,
+    "animation_fps": 10
+  }
+}
