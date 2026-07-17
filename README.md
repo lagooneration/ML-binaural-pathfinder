@@ -1,6 +1,6 @@
 # Binaural Audio Path Optimization Simulator
 
-This project implements a sophisticated machine learning system for optimizing navigation paths in 3D environments with multiple audio sources, considering binaural hearing effects and masking phenomena.
+This project explores how machine learning can assist people with hearing difficulties in navigating complex 3D environments filled with multiple speakers. By modeling binaural hearing effects—such as interaural time and level differences—and accounting for masking phenomena, the system evolves optimal paths that enhance intelligibility of target voices in spatially arranged multi-speaker scenarios. The goal is to provide adaptive navigation strategies that improve access to clear auditory information in challenging acoustic settings.
 
 ## Overview
 
